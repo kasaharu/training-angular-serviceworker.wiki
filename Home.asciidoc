@@ -1,0 +1,9 @@
+Welcome to the training-angular-serviceworker wiki!
+
+# 起動方法
+
+* 下記コマンドで起動
+
+```
+$ yarn node-static
+```
